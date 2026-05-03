@@ -1,0 +1,57 @@
+{
+    "countries": [
+      {
+        "id": 1,
+        "name": "Australia",
+        "cities": [
+          {
+            "name": "Melbourne, Australia",
+            "imageUrl": "https://images.unsplash.com/photo-1508057198894-247b23fe5ade",
+            "description": "Famous for arts, coffee culture, and street life."
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Japan",
+        "cities": [
+          {
+            "name": "Tokyo, Japan",
+            "imageUrl": "https://images.unsplash.com/photo-1549692520-acc6669e2f0c",
+            "description": "A modern city with traditional temples and advanced technology."
+          },
+          {
+            "name": "Kyoto, Japan",
+            "imageUrl": "https://images.unsplash.com/photo-1504788363733-507549153474",
+            "description": "Known for shrines, temples, and cherry blossoms."
+          }
+        ]
+      }
+    ],
+  
+    "temples": [
+        {
+            "name": "Angkor Wat, Cambodia",
+            "imageUrl": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800",
+            "description": "One of the largest religious monuments in the world."
+          },
+          {
+            "name": "Golden Temple, India",
+            "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/The_Golden_Temple_of_Amrithsar_7.jpg",
+            "description": "A sacred Sikh temple known for its golden structure."
+          }
+    ],
+  
+    "beaches": [
+      {
+        "name": "Bondi Beach, Australia",
+        "imageUrl": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e",
+        "description": "One of Australia's most famous beaches."
+      },
+      {
+        "name": "Copacabana Beach, Brazil",
+        "imageUrl": "https://images.unsplash.com/photo-1500375592092-40eb2168fd21",
+        "description": "A lively beach in Rio de Janeiro."
+      }
+    ]
+  }
