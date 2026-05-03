@@ -372,6 +372,7 @@ nav button {
   
   /* SEARCH TITLE */
   #results h2 {
+    text-align: center;
     font-size: 30px;
     color: orange;
     margin-bottom: 20px;
