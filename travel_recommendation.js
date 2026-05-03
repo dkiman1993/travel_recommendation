@@ -8,12 +8,15 @@ async function fetchData() {
     const keyword = document.getElementById('searchInput').value.toLowerCase().trim();
     const resultsContainer = document.getElementById('results');
   
-        resultsContainer.innerHTML = `
+    resultsContainer.innerHTML = `
+
     <h2 class="results-title">Search Results</h2>
+
     <div class="results-wrapper"></div>
+
     `;
 
-    const wrapper = document.querySelector('.results-wrapper');
+const wrapper = document.querySelector('.results-wrapper');
   
     let results = [];
   
